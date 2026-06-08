@@ -1,0 +1,12 @@
+[build]
+  base = "forjanova-servicios-ya"
+  command = "npm run build"
+  publish = "forjanova-servicios-ya/dist"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
